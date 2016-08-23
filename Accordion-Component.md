@@ -44,3 +44,13 @@ Each pane must have one title, which will describe the content below. The render
 ```html
 <a href="#" class="accordion-title">Accordion Title</a>
 ```
+
+### Pane-Content (`<pane-content>`)
+
+The `<pane-content>` segment contain our content which should be displayed when the pane is active. Lets grab the content example above and preview how it will look after rendering:
+
+```html
+<div class="accordion-content" data-tab-content="">
+  Your content goes here ...
+</div>
+```
