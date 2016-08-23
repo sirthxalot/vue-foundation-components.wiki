@@ -20,4 +20,9 @@ A badge will typically be describing another element on the page. To bind the tw
 <h1 aria-describedby="messageCount">Unread Messages</h1>
 <badge id="messageCount">1</badge>
 ```
+
+Finally, the content itself might need more context for users that use screen readers. You can add extra text inside the badge using the `.show-for-sr` class.
+
+```html
+<badge>1 <span class="show-for-sr">unread message</span></badge>
 ```
