@@ -6,9 +6,11 @@ The default markup in order to generate an accordion, will look like the followi
 
 ```html
 <accordion>
-  <title>Accordion Title</title>
-  <content>
-    You content goes here ...
-  </content>
+  <panel>
+    <title>Accordion Title</title>
+    <content>
+      You content goes here ...
+    </content>
+  </panel>
 </accordion>
 ```
