@@ -14,3 +14,7 @@ The default markup in order to generate an accordion, will look like the followi
   </panel>
 </accordion>
 ```
+
+So lets take a look deeper into each segment of our accordion component:
+
+### Accordion (`<accordion>`)
