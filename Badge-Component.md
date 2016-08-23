@@ -13,3 +13,11 @@ will be rendered into:
 ```html
 <span class="badge">1</span>
 ```
+
+A badge will typically be describing another element on the page. To bind the two elements together, give the badge a unique ID, and reference that ID in an aria-describedby attribute on the main element.
+
+```html
+<h1 aria-describedby="messageCount">Unread Messages</h1>
+<badge id="messageCount">1</badge>
+```
+```
