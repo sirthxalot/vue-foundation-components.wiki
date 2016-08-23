@@ -7,10 +7,10 @@ The default markup in order to generate an accordion, will look like the followi
 ```html
 <accordion>
   <pane>
-    <title>Accordion Title</title>
-    <content>
+    <pane-title>Accordion Title</pane-title>
+    <pane-content>
       You content goes here ...
-    </content>
+    </pane-content>
   </pane>
 </accordion>
 ```
