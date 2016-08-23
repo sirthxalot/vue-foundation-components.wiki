@@ -28,7 +28,7 @@ So lets take a look how the rendered markup will look like:
 </ul>
 ```
 
-### Pane `is-active=""`-Attribut
+## Pane `is-active=""` Attribut
 
 To mark which pane should be open by default, add the attribute `is-active=""` to that pane:
 
