@@ -26,3 +26,11 @@ The accordion wrapper will generate a unordered list with the necessary css for 
 ...
 </ul>
 ```
+
+### Pane (`<pane>`)
+
+Inside the accordion, we can place a series of panes. The pane segment will be rendered into the following markup by default:
+
+```html
+<li class="accordion-item is-active" data-accordion-item=""></li>
+```
