@@ -15,16 +15,6 @@ The default markup in order to generate an accordion, will look like the followi
 </accordion>
 ```
 
-### Pane `is-active=""`-Attribut
-
-To mark which pane should be open by default, add the attribute `is-active=""` to that pane:
-
-```html
-<pane is-active="">
-  ...
-</pane>
-```
-
 So lets take a look how the rendered markup will look like:
 
 ```html
@@ -36,4 +26,14 @@ So lets take a look how the rendered markup will look like:
     </div>
   </li>
 </ul>
+```
+
+### Pane `is-active=""`-Attribut
+
+To mark which pane should be open by default, add the attribute `is-active=""` to that pane:
+
+```html
+<pane is-active="">
+  ...
+</pane>
 ```
