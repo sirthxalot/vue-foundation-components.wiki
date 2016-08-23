@@ -6,7 +6,7 @@ The default markup in order to generate an accordion, will look like the followi
 
 ```html
 <accordion>
-  <pane is-active="">
+  <pane active="">
     <pane-title>Accordion Title</pane-title>
     <pane-content>
       You content goes here ...
@@ -40,20 +40,20 @@ To mark which pane should be open by default, add the attribute `active=""` to t
 
 ## Allow Multi Expand
 
-By default, only one pane of an accordion can be open at a time. This can be changed by setting the `multi-expand=""` attribute to the accordion:
+By default, only one pane of an accordion can be open at a time. This can be changed by setting the `multiExpand="true"` attribute to the accordion:
 
 ```html
-<accordion multi-expand="">
+<accordion multiExpand="true">
   ...
 </accordion>
 ```
 
 ## All Closable
 
-By default, at least one pane in an accordion must be open. This can be changed by setting the `all-closable=""` attribute to the accordion:
+By default, at least one pane in an accordion must be open. This can be changed by setting the `closable="true"` attribute to the accordion:
 
 ```html
-<accordion all-closable="">
+<accordion closable="true">
   ...
 </accordion>
 ```
