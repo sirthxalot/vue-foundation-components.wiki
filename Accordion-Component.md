@@ -36,3 +36,11 @@ Inside the accordion, we can place a series of panes, where we will put in our a
   ...
 </li>
 ```
+
+### Pane-Title (`<pane-title>`)
+
+Each pane must have one title, which will describe the content below. The rendered markup for our `<pane-title>Accordion Title</pane-title>`, will result in:
+
+```html
+<a href="#" class="accordion-title">Accordion Title</a>
+```
