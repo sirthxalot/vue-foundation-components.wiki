@@ -18,3 +18,11 @@ The default markup in order to generate an accordion, will look like the followi
 So lets take a look deeper into each segment of our accordion component:
 
 ### Accordion (`<accordion>`)
+
+The accordion wrapper will generate a unordered list with the necessary css for the accordion. By default it looks like this:
+
+```html
+<ul class="accordion" data-accordion="">
+...
+</ul>
+```
