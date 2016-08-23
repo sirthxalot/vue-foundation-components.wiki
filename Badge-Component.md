@@ -26,3 +26,11 @@ Finally, the content itself might need more context for users that use screen re
 ```html
 <badge>1 <span class="show-for-sr">unread message</span></badge>
 ```
+
+## Coloring
+
+Badges can be colored with the same classes used for buttons and other components.
+
+```html
+<badge color="success">1</badge>
+```
