@@ -41,7 +41,7 @@ Badges can be colored with the same classes used for buttons and other component
 
 ## With Icons
 
-An icon can be used in place of text. We're using the Foundation icon font here, but any icon fonts or image-based icons will work fine.
+An icon can be used in place of text. We're using the [Foundation icon font](http://zurb.com/playground/foundation-icon-fonts-3) here, but any icon fonts or image-based icons will work fine.
 
 ```html
 <badge><i class="fi-share"></i></badge>
