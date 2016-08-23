@@ -32,5 +32,17 @@ Finally, the content itself might need more context for users that use screen re
 Badges can be colored with the same classes used for buttons and other components.
 
 ```html
+<badge color="primary">1</badge>
+<badge color="secondary">1</badge>
 <badge color="success">1</badge>
+<badge color="alert">1</badge>
+<badge color="warning">1</badge>
+```
+
+## With Icons
+
+An icon can be used in place of text. We're using the Foundation icon font here, but any icon fonts or image-based icons will work fine.
+
+```html
+<badge><i class="fi-share"></i></badge>
 ```
