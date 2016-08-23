@@ -6,7 +6,7 @@ The default markup in order to generate an accordion, will look like the followi
 
 ```html
 <accordion>
-  <pane>
+  <pane is-active="">
     <pane-title>Accordion Title</pane-title>
     <pane-content>
       You content goes here ...
