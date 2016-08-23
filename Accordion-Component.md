@@ -37,3 +37,13 @@ To mark which pane should be open by default, add the attribute `is-active=""` t
   ...
 </pane>
 ```
+
+## Allow Multi Expand
+
+By default, only one pane of an accordion can be open at a time. This can be changed by setting the `multi-expand=""` attribute to the accordion:
+
+```html
+<accordion multi-expand="">
+  ...
+</accordion>
+```
