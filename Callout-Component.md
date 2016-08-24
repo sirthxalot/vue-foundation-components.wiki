@@ -32,7 +32,7 @@ But in order to simplify this a little bit, I also created their own components 
 
 Its up to you which one you will prefer. Both will result in an information message which could be used in order to inform your clients.
 
-> ## Info Message has no styling
+> ## Info Message has No Styling
 >
 > Foundation does not come with an info style out of box, by default it will use the primary class in order to do this. But I am not a fan, so I will add the `.info` class to the info boxes. I add manualy I stylesheet on top of `examples/callout.html` in order to give you a hint how your class could look like.
 
