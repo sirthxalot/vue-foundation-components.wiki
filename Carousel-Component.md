@@ -19,6 +19,7 @@ The wrapper houses the entire carousel. We use the `label=""` attribute to label
 
 ```html
 <carousel label="Testing the dummy carousel">
+  ...
 </carousel>
 ```
 
