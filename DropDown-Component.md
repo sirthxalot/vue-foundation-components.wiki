@@ -13,7 +13,7 @@ Wow awesome I am droping like its hot!
 You can put into your dropdown what ever you want. Heres an example of a dropdown containing a form:
 
 ```html
-<dropdown text="A dropdown - form example">
+<dropdown text="A dropdown - form example" data-auto-focus="true">
   Example form in a dropdown.
   <form>
     <div class="row">
