@@ -27,7 +27,7 @@ You can choose between these types, which will render various formats of our cal
 But in order to simplify this a little bit, I also created their own components for them so you can use the type as a tag:
 
 ```html
-<info>Your Simply Info Message
+<info>Your Simply Info Message</info>
 ```
 
-Both will result in an information message which could be used in order to inform your clients.
+Its up to you which one you will prefer. Both will result in an information message which could be used in order to inform your clients.
