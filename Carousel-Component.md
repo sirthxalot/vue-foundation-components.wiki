@@ -69,3 +69,16 @@ The bullets serve two purposes: they mark the current slide, and can be clicked 
 </nav>
 ...
 ```
+
+## Slide Contents
+
+A carousel slide can contain images or HTML—you can even mix between slides in one carousel!
+
+```html
+<slide>
+  <div>
+    <h3 class="text-center">2: You can also throw some text in here!</h3>
+    <p class="text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde harum rem, beatae ipsa consectetur quisquam. Rerum ratione, delectus atque tempore sed, suscipit ullam, beatae distinctio cupiditate ipsam eligendi tempora expedita.</p>
+    <h3 class="text-center">This Orbit slider does not use animations.</h3>
+  </div>
+</slide>
