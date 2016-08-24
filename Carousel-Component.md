@@ -8,3 +8,12 @@ Here's a complete example—we'll break down the individual pieces farther down.
 <carousel label="Testing the dummy carousel">
 </carousel>
 ```
+
+## Wrapper
+
+The wrapper houses the entire carousel. We use the `label=""` attribute to label what the carousel is, for assistive technology.
+
+```html
+<carousel label="Testing the dummy carousel">
+</carousel>
+```
