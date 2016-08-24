@@ -38,7 +38,7 @@ Its up to you which one you will prefer. Both will result in an information mess
 
 > ## The Magic of the Type Attribute
 >
-> May you have noticed that Foundation Sites offers another format of callouts by adding the `.secondary` class. Well why is this missing? This is just because in my oppinion there is no component needed called secondary, but I agree that you may will need something to tweak into the style. So here is the deal: You can use the `type=""` attribute, in order to add any class you would like to add and create your own styles. Since the `.secondary` class already exists you can try out: `<callout type="secondary">This is a secondary message.</callout>`.
+> May you have noticed that Foundation Sites offers another format of callouts by adding the `.secondary` class. Well why is this missing? This is just because in my oppinion there is no component needed called secondary, but I agree that you may will need something to tweak into the style. So here is the deal: You can use the `type=""` attribute, in order to add any class you would like to add and create your own styles. Since the `.secondary` class already exists you can try this out, using: `<callout type="secondary">This is a secondary message.</callout>`.
 
 ## Sizing
 
