@@ -30,7 +30,7 @@ The slide houses the markup we would like to use within our slider. The first sl
 ```html
 ...
 <slide>
-    <img class="orbit-image" src="assets/img/orbit/01.jpg" alt="Space">
+    <img class="orbit-image" src="http://foundation.zurb.com/sites/docs/assets/img/orbit/01.jpg" alt="Space">
     <figcaption class="orbit-caption">Space, the final frontier.</figcaption>
 </slide>
 ...
