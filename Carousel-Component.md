@@ -40,7 +40,7 @@ The slide houses the markup we would like to use within our slider. The first sl
 
 ## Next/Previous Arrows
 
-Carousel controls use the `carousel-previous` and `carousel-next` tag. The below example has an important accessibility hook: since we're using ASCII arrows for the carousel controls, we add screen reader-only text (wrapped in the class .show-for-sr) that explain what the controls do.
+Carousel controls use the `<carousel-previous>` and `<carousel-next>` tag. The below example has an important accessibility hook: since we're using ASCII arrows for the carousel controls, we add screen reader-only text (wrapped in the class .show-for-sr) that explain what the controls do.
 
 ```html
 ...
