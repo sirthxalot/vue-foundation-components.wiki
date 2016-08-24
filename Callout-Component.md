@@ -31,3 +31,17 @@ But in order to simplify this a little bit, I also created their own components 
 ```
 
 Its up to you which one you will prefer. Both will result in an information message which could be used in order to inform your clients.
+
+### Message
+
+```html
+<callout>Your Message</callout>
+<message>Your Message</message>
+```
+
+### Info
+
+```html
+<callout type="info">Your Message</callout>
+<info>Your Message</info>
+```
