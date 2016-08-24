@@ -17,3 +17,17 @@ This snippet will generate a default callout which can be used for regular messa
 - Warning
 - Alert
 - Success
+
+You can choose between these types, which will render various formats of our callout component. Well there are two ways in order to choose which type will be used. First let me introduce the `type=""` attribute. Here you can define which type you would like to use:
+
+```html
+<callout type="info">Your Info Message</callout>
+```
+
+But in order to simplify this a little bit, I also created their own components for them so you can use the type as a tag:
+
+```html
+<info>Your Simply Info Message
+```
+
+Both will result in an information message which could be used in order to inform your clients.
