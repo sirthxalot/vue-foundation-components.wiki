@@ -24,7 +24,7 @@ You can choose between these types, which will render various formats of our cal
 <callout type="info">Your Info Message</callout>
 ```
 
-But in order to simplify this a little bit, I also created their own components for them so you can use the type as a tag:
+But in order to simplify this a little bit, I also created their own components for them so you can use the type as a tag. These type tags has the same attributes as the callout component except for the `type=""` attribute:
 
 ```html
 <info>Your Simply Info Message</info>
