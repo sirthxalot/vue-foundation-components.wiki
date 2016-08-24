@@ -2,10 +2,10 @@
 
 ## Basics
 
-A simple dropdown will look like the following example:
+A simple dropdown needs to have just a `text=""` attribute and your content:
 
 ```html
-<dropdown>
+<dropdown text="DropDown">
 Wow awesome I am droping like its hot!
 </dropdown>
 ```
