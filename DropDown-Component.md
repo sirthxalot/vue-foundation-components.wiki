@@ -1,0 +1,1 @@
+> Dropdown panes are little happy sprites which can be revealed on click or hover.
