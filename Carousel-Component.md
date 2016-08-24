@@ -6,10 +6,10 @@ Here's a complete example—we'll break down the individual pieces farther down.
 
 ```html
 <carousel label="Testing the dummy carousel">
-  <slide>
-    <img class="orbit-image" src="assets/img/orbit/01.jpg" alt="Space">
-    <figcaption class="orbit-caption">Space, the final frontier.</figcaption>
-  </slide>
+    <slide>
+        <img class="orbit-image" src="assets/img/orbit/01.jpg" alt="Space">
+        <figcaption class="orbit-caption">Space, the final frontier.</figcaption>
+    </slide>
 </carousel>
 ```
 
