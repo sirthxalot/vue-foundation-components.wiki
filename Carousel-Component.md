@@ -43,6 +43,16 @@ The wrapper houses the entire carousel. We use the `label=""` attribute to label
 </carousel>
 ```
 
+## Slide Container
+
+The slide container houses each individual slide. In our above markup example, we also placed the buttons in here, so we can anchor them to the center edge of the slide container. However, they can be moved anywhere within the slide container.
+
+```html
+<slide-container>
+...
+</slide-container>
+```
+
 ## Slide
 
 The slide houses the markup we would like to use within our slider. The first slide is marked with the `.is-active` class to indicate it's the default. You can place any HTML you want inside of the slide, but foundation offers some premade styles for image-based slides with a caption.
