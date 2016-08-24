@@ -7,8 +7,8 @@ Here's a complete example—we'll break down the individual pieces farther down.
 ```html
 <carousel label="Testing the dummy carousel">
   <slide-container>
-    <carousel-previous></carousel-previous>
-    <carousel-next></carousel-next>
+    <slide-previous></slide-previous>
+    <slide-next></slide-next>
     <slide>
       <img class="orbit-image" src="http://foundation.zurb.com/sites/docs/assets/img/orbit/01.jpg" alt="Space">
       <figcaption class="orbit-caption">Space, the final frontier.</figcaption>
@@ -70,12 +70,12 @@ The slide houses the markup we would like to use within our slider. The first sl
 
 ## Next/Previous Arrows
 
-Carousel controls use the `<carousel-previous>` and `<carousel-next>` tag. The below example has an important accessibility hook: since we're using ASCII arrows for the carousel controls, we add screen reader-only text (wrapped in the class .show-for-sr) that explain what the controls do.
+Carousel controls use the `<slide-previous>` and `<slide-next>` tag. The below example has an important accessibility hook: since we're using ASCII arrows for the carousel controls, we add screen reader-only text (wrapped in the class .show-for-sr) that explain what the controls do.
 
 ```html
 ...
-<carousel-previous></carousel-previous>
-<carousel-next></carousel-next>
+<slide-previous></slide-previous>
+<slide-next></slide-next>
 ...
 ```
 
