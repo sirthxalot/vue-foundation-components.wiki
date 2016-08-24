@@ -17,3 +17,7 @@ The wrapper houses the entire carousel. We use the `label=""` attribute to label
 <carousel label="Testing the dummy carousel">
 </carousel>
 ```
+
+## Slide Container
+
+The slide container houses each individual slide. In our above markup example, we also placed the buttons in here, so we can anchor them to the center edge of the slide container. However, they can be moved anywhere within the carousel wrapper.
