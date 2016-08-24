@@ -34,7 +34,7 @@ Its up to you which one you will prefer. Both will result in an information mess
 
 ## Sizing
 
-Callouts can be sized using the `size=""` attribute. These will affect the padding around content to be smaller and larger respectively.
+Callouts can be sized using the `size="small"` or `size="large"` attribute. These will affect the padding around content to be smaller and larger respectively.
 
 ```html
 <callout size="small">Your Message ...</callout>
