@@ -37,11 +37,19 @@ Its up to you which one you will prefer. Both will result in an information mess
 Callouts can be sized using the `size="small"` or `size="large"` attribute. These will affect the padding around content to be smaller and larger respectively.
 
 ```html
-<callout size="small">Your Message ...</callout>
+<callout size="small">Your Small Message ...</callout>
 ```
 
 or 
 
 ```html
-<callout size="large">Your Message ...</callout>
+<callout size="large">Your Large Message ...</callout>
+```
+
+## Making Closable
+
+Pair the callout with the close button component by using the `closable="true" attribute to create a dismissable alert box:
+
+```html
+<callout closable="true">I am closable ...</callout>
 ```
