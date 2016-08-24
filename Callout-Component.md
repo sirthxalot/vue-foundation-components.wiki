@@ -32,16 +32,10 @@ But in order to simplify this a little bit, I also created their own components 
 
 Its up to you which one you will prefer. Both will result in an information message which could be used in order to inform your clients.
 
-### Message
+## Sizing
+
+Callouts can be sized using the `size=""` attribute. These will affect the padding around content to be smaller and larger respectively.
 
 ```html
-<callout>Your Message</callout>
-<message>Your Message</message>
-```
-
-### Info
-
-```html
-<callout type="info">Your Message</callout>
-<info>Your Message</info>
+<callout size="small">Your Message ...</callout>
 ```
