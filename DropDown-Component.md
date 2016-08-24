@@ -32,6 +32,10 @@ You can put into your dropdown what ever you want. Heres an example of a dropdow
 </dropdown>
 ```
 
+## Autofocus
+
+May you have noticed that I am using the `data-auto-focus="true"` within my form example. Well this allows to use autofocus within your dropdown, which is pretty damn cool.
+
 ## Positioning
 
 By default, a dropdown anchors below the button that opened it. Add the `position=""` attribute to the dropdown to change this behaviour:
