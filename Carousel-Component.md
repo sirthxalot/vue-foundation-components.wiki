@@ -1,0 +1,1 @@
+> An image and content carousel with animation support and many customizable options.
