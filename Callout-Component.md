@@ -32,6 +32,10 @@ But in order to simplify this a little bit, I also created their own components 
 
 Its up to you which one you will prefer. Both will result in an information message which could be used in order to inform your clients.
 
+> ## Info Message has no styling
+>
+> Foundation does not come with an info style out of box, by default it will use the primary class in order to do this. But I am not a fan, so I will add the `.info` class to the info boxes. I add manualy I stylesheet on top of `examples/callout.html` in order to give you a hint how your class could look like.
+
 ## Sizing
 
 Callouts can be sized using the `size="small"` or `size="large"` attribute. These will affect the padding around content to be smaller and larger respectively.
