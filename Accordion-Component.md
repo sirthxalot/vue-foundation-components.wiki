@@ -50,10 +50,10 @@ By default, only one pane of an accordion can be open at a time. This can be cha
 
 ## All Closable
 
-By default, at least one pane in an accordion must be open. This can be changed by setting the `closable="true"` attribute to the accordion:
+By default, at least one pane in an accordion must be open. This can be changed by setting the `allClosable="true"` attribute to the accordion:
 
 ```html
-<accordion closable="true">
+<accordion allClosable="true">
   ...
 </accordion>
 ```
