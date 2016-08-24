@@ -1,0 +1,1 @@
+> Modal dialogs, or pop-up windows, are handy for prototyping and production. 
