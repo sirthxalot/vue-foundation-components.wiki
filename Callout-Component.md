@@ -48,7 +48,7 @@ or
 
 ## Making Closable
 
-Pair the callout with the close button component by using the `closable="true" attribute to create a dismissable alert box:
+Pair the callout with the close button component by using the `closable="true"` attribute to create a dismissable alert box:
 
 ```html
 <callout closable="true">I am closable ...</callout>
