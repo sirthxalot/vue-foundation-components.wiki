@@ -20,4 +20,4 @@ The wrapper houses the entire carousel. We use the `label=""` attribute to label
 
 ## Slide
 
-The slide houses the markup we would like to use within our slider. The first slide is marked with the `.is-active` class to indicate it's the default. You can place any HTML you want inside of the slide, but we have some premade styles for image-based slides with a caption.
+The slide houses the markup we would like to use within our slider. The first slide is marked with the `.is-active` class to indicate it's the default. You can place any HTML you want inside of the slide, but foundation offers some premade styles for image-based slides with a caption.
