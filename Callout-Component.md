@@ -9,3 +9,6 @@ In order to generate a callout use simply:
 ```
 
 This snippet will generate a default callout which can be used for regular messages.
+
+## Types
+
