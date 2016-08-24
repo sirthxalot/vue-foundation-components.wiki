@@ -12,3 +12,8 @@ This snippet will generate a default callout which can be used for regular messa
 
 ## Types
 
+- Info
+- Message
+- Warning
+- Alert
+- Success
