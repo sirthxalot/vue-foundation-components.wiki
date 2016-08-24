@@ -39,3 +39,9 @@ Callouts can be sized using the `size="small"` or `size="large"` attribute. Thes
 ```html
 <callout size="small">Your Message ...</callout>
 ```
+
+or 
+
+```html
+<callout size="large">Your Message ...</callout>
+```
