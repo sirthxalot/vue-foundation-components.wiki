@@ -36,8 +36,6 @@ You can put into your dropdown what ever you want. Heres an example of a dropdow
 
 By default, a dropdown anchors below the button that opened it. Add the `position=""` attribute to the dropdown to change this behaviour:
 
-class .top, .right, or .bottom
-
 ```html
 <dropdown text="Top DropDown" position="top">I am on the top!</dropdown>
 <dropdown text="Right DropDown" position="right">I am on the right!</dropdown>
