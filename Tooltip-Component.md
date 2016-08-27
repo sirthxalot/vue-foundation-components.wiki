@@ -11,7 +11,7 @@
 By default, clicking on a tooltip will leave it open until you click somewhere else. However, you can disable that by adding `click-open="false"` attribute.
 
 ```html
-<tooltip tip="Term definition" click-open="false">Term</tooltip>
+<tooltip tip="Term definition" open="false">Term</tooltip>
 ```
 
 ## Postioning
