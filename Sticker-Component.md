@@ -13,3 +13,14 @@ You can also add the `description=""` attribute, in order to describe your stick
 ```html
 <sticker description="The Sticker Level">Default</sticker>
 ```
+
+## Coloring
+
+Stickers can be colored with the same classes used for buttons and other components:
+
+```html
+<sticker color="secondary">Secondary Sticker</sticker>
+<sticker color="success">Success Sticker</sticker>
+<sticker color="alert">Alert Sticker</sticker>
+<sticker color="warning">Warning Sticker</sticker>
+```
