@@ -19,6 +19,16 @@ or you add your own way in order to open the modal:
 <modal id="custom-modal">Custom Modal</modal>
 ```
 
+You'll also need a way to close the modal from inside. By default, modals will close if clicked outside of, or if the esc key is pressed. However, you'll generally also want to add your own click trigger. Add the attribute data-close to any element within the modal to add one.
+
+You can use our handy close button styles to do this:
+
+```html
+<button class="close-button" data-close aria-label="Close modal" type="button">
+  <span aria-hidden="true">&times;</span>
+</button>
+```
+
 ## Sizing
 
 On small screens, a modal is always 100% of the width of the screen. On medium-sized screens and larger, the width changes to 80%.
