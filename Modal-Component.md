@@ -18,3 +18,14 @@ or you add your own way in order to open the modal:
 <button class="button success" data-open="custom-modal">Open Custom</button>
 <modal id="custom-modal">Custom Modal</modal>
 ```
+
+## Sizing
+
+On small screens, a modal is always 100% of the width of the screen. On medium-sized screens and larger, the width changes to 80%.
+
+The size of a modal can be changed using the `size=""` attribute, which are added to the modal container:
+
+`size="tiny"`: 30% wide
+`size="small"`: 50% wide
+`size="large"`: 90% wide
+`size="full"`: 100% width and height, defaults the escClose option to true, as well as creates a close button.
