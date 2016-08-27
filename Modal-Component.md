@@ -29,6 +29,14 @@ You can use our handy close button styles to do this:
 </button>
 ```
 
+or you set the `closable="true"` attribute:
+
+```html
+<modal label="Closable Modal" closable="true">
+    You can put any Markup in here ...
+</modal>
+```
+
 ## Sizing
 
 On small screens, a modal is always 100% of the width of the screen. On medium-sized screens and larger, the width changes to 80%.
