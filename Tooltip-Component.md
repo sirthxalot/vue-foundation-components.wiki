@@ -13,3 +13,13 @@ By default, clicking on a tooltip will leave it open until you click somewhere e
 ```html
 <tooltip tip="Term definition" click-open="false">Term</tooltip>
 ```
+
+## Postioning
+
+By default a tooltip will shown below the tooltip element, but you can change this behaviour using the `position=""` attribute:
+
+```html
+<tooltip tip="Term definition" position="top">Term (Top Position)</tooltip>
+<tooltip tip="Term definition" position="left">Term (Left Position)</tooltip>
+<tooltip tip="Term definition" position="Right">Term (Right Position)</tooltip>
+```
