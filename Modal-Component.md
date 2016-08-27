@@ -15,8 +15,8 @@ The default markup in order to generate a modal will look like the following:
 Now you'll also need a way to open the modal. This can been done in two (2) ways:
 
 ```html
+<modal-button>Open Modal</modal-button>
 <modal>
-  <modal-button>Open Modal</modal-button>
   Your content goes here.
 </modal>
 ```
