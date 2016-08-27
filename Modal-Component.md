@@ -48,14 +48,9 @@ To remove the overlay, add the attribute `overlay="false"` to the modal.
 
 ## Animations
 
-To use animations from the Motion UI library, include the `animation-in="someAnimationIn"` and `animation-out="someAnimationOut"` attributes:
+To use animations from the Motion UI library, include the `animation="someAnimationIn"` attribute:
 
 ```html
-<modal label="Spin-In Modal" animationIn="spin-in">
-  I am spining ing ing ing ing ... in
-</modal>
-
-<modal label="Spin-Out Modal" animationOut="spin-out">
-  I am spining ing ing ing ing ... out
-</modal>
-```
+<modal label="Spin-In Modal" animation-in="spin">
+    This modal is totally spinning
+</modal>```
