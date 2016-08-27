@@ -41,7 +41,7 @@ The size of a modal can be changed using the `size=""` attribute, which are adde
 To remove the overlay, add the attribute `overlay="false"` to the modal.
 
 ```html
-<modal label="Tiny Modal" overlay="false">
+<modal label="Remove Overlay" overlay="false">
   No overlay for modals
 </modal>
 ```
