@@ -7,7 +7,8 @@ A modal is just an empty container, so you can put any kind of content inside it
 The default markup in order to generate a modal will look like the following:
 
 ```html
-<modal label="Open my modal">
+<modal-button>Open my Modal</modal-button>
+<modal>
   Your content goes here.
 </modal>
 ```
