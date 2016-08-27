@@ -25,7 +25,7 @@ On small screens, a modal is always 100% of the width of the screen. On medium-s
 
 The size of a modal can be changed using the `size=""` attribute, which are added to the modal container:
 
-`size="tiny"`: 30% wide  
-`size="small"`: 50% wide  
-`size="large"`: 90% wide  
-`size="full"`: 100% width and height, defaults the escClose option to true, as well as creates a close button.
+* `size="tiny"`: 30% wide
+* `size="small"`: 50% wide
+* `size="large"`: 90% wide
+* `size="full"`: 100% width and height, defaults the escClose option to true, as well as creates a close button.
