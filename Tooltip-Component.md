@@ -8,4 +8,8 @@
 
 ## Tooltip clicking
 
-By default, clicking on a tooltip will leave it open until you click somewhere else. However, you can disable that by adding data-click-open="false"
+By default, clicking on a tooltip will leave it open until you click somewhere else. However, you can disable that by adding `click-open="false"` attribute.
+
+```html
+<tooltip tip="Term definition" click-open="false">Term</tooltip>
+```
