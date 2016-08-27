@@ -53,4 +53,15 @@ To use animations from the Motion UI library, include the `animation="someAnimat
 ```html
 <modal label="Spin-In Modal" animation="spin">
     This modal is totally spinning
-</modal>```
+</modal>
+```
+
+## Accessibility
+
+Modals by default are accessible through the use of various ARIA attributes. To make a modal even more accessible, designate a label to the modal by adding `aria-labelledby="exampleModalHeader1"` to the container and `id="exampleModalHeader1"` to the elment you want to designate as the label.
+
+```html
+<modal label="Accessibility" aria-labelledby="exampleModalHeader1">
+    <h1 id="exampleModalHeader1">Accessibility Modal Example</h1> 
+</modal>
+```
