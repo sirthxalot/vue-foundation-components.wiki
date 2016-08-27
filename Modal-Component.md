@@ -54,4 +54,8 @@ To use animations from the Motion UI library, include the `animation-in="someAni
 <modal label="Spin-In Modal" animation-in="spin-in">
   I am spining ing ing ing ing ... in
 </modal>
+
+<modal label="Spin-Out Modal" animation-out="spin-out">
+  I am spining ing ing ing ing ... out
+</modal>
 ```
