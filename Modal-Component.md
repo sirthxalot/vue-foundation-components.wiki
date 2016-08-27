@@ -58,7 +58,7 @@ To use animations from the Motion UI library, include the `animation="someAnimat
 
 ## Accessibility
 
-Modals by default are accessible through the use of various ARIA attributes. To make a modal even more accessible, designate a label to the modal by adding `aria-labelledby="exampleModalHeader1"` to the container and `id="exampleModalHeader1"` to the elment you want to designate as the label.
+Modals by default are accessible through the use of various ARIA attributes. To make a modal even more accessible, designate a label to the modal by adding `labelledby="exampleModalHeader1"` to the container and `id="exampleModalHeader1"` to the elment you want to designate as the label.
 
 ```html
 <modal label="Accessibility" labelledby="exampleModalHeader1">
